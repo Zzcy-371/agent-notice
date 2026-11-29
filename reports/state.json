@@ -1293,9 +1293,9 @@
     "last_sent": "2026-09-29"
   },
   "https://github.com/firecrawl/firecrawl": {
-    "score": 196826,
-    "fingerprint": "86c7f2220a6c66d5d915a21e9588b597a8a2ad4a9a0c2c517a1ee13cbd41580b",
-    "last_sent": "2026-10-30"
+    "score": 212486,
+    "fingerprint": "eae4142ec4a54989f0f9316075820e686bf3d928a76e2b6b619740c08b5af8c9",
+    "last_sent": "2026-11-29"
   },
   "https://instapath.ai/": {
     "score": 0,
@@ -2266,5 +2266,20 @@
     "score": 0,
     "fingerprint": "c7960569313bcd885d3d81e5de968b231953323f8e2dc0f0fcda4d9fe7f53e7a",
     "last_sent": "2026-11-28"
+  },
+  "https://github.com/simplexai-labs/linger": {
+    "score": 0,
+    "fingerprint": "da582955bb5e132b28c490fc4b7236556b82880cf4de3ba2199f8fa6c19a67b7",
+    "last_sent": "2026-11-29"
+  },
+  "https://github.com/webbrain-one/webbrain": {
+    "score": 0,
+    "fingerprint": "ccd8dff58697e9f58a60994e7abc79196ca16636b56c65ef0be314d5d1e9bee3",
+    "last_sent": "2026-11-29"
+  },
+  "https://github.com/loayabdalslam/HR-AGENT": {
+    "score": 0,
+    "fingerprint": "e5f06cc07a8f94a258a2914f768ccbb115427fba04aee0c3e7411c1fb112eb33",
+    "last_sent": "2026-11-29"
   }
 }
