@@ -73,9 +73,9 @@
     "last_sent": "2026-07-17"
   },
   "https://github.com/browser-use/browser-use": {
-    "score": 118798,
-    "fingerprint": "5d76ee32bd5033068ce1a32863ab218619b49148100efbe965c19eb7d263e7c1",
-    "last_sent": "2026-10-22"
+    "score": 122379,
+    "fingerprint": "1887dd858a87296c12c823e1d4826feaed86f56ca6608e0f4aa17ceadceeea33",
+    "last_sent": "2026-11-30"
   },
   "https://github.com/DietrichGebert/ponytail": {
     "score": 190476,
@@ -2281,5 +2281,20 @@
     "score": 0,
     "fingerprint": "e5f06cc07a8f94a258a2914f768ccbb115427fba04aee0c3e7411c1fb112eb33",
     "last_sent": "2026-11-29"
+  },
+  "https://mingent.org/": {
+    "score": 0,
+    "fingerprint": "44b62be7c3feb40cc5e0d0f9d44a05bd9233ad3dd48e2e4e4f6303cc3b66b10e",
+    "last_sent": "2026-11-30"
+  },
+  "https://finshield.finogeeks.club/en/blog/appcontainer-child-processes.html": {
+    "score": 0,
+    "fingerprint": "84b04ccad9063d9a2643e5b8d6f79f34a7854932975fa5ba30019fef660ad4d3",
+    "last_sent": "2026-11-30"
+  },
+  "https://muthuishere.github.io/askx": {
+    "score": 0,
+    "fingerprint": "2daa9c46fe58f4d229da5c27c7817d60dca1c620bc987bb681d01c74dc3c6524",
+    "last_sent": "2026-11-30"
   }
 }
