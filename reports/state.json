@@ -2316,5 +2316,25 @@
     "score": 0,
     "fingerprint": "016b0a1a1a84986822eeef684562988bf02743be9057a109880bdfc4f1ff8ff5",
     "last_sent": "2026-12-01"
+  },
+  "https://gitlab.torproject.org/tpo/core/tor/-/blob/main/doc/HACKING/AgentPlanningWorkflow.md": {
+    "score": 0,
+    "fingerprint": "12bde717740682f06ed799214741c1faaa878ee39a41996ffa929564d0e5d083",
+    "last_sent": "2026-12-02"
+  },
+  "https://falconer.com/notes/agent-loops-cost": {
+    "score": 0,
+    "fingerprint": "748078c2f541bd6877403096d7647892ec27fee5bf98bc8c43536a6672f82c3e",
+    "last_sent": "2026-12-02"
+  },
+  "https://github.com/aws-samples/sample-incident-response-agent": {
+    "score": 0,
+    "fingerprint": "5c931da3c1ac19353bb229906baa6f55d8a1559456098d155e9608dca8edb628",
+    "last_sent": "2026-12-02"
+  },
+  "https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform": {
+    "score": 0,
+    "fingerprint": "e35f5dc39911e8c6f65b5822ec5862e05864d9ef8672f525807f173fd9d841d0",
+    "last_sent": "2026-12-02"
   }
 }
