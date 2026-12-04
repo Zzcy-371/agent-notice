@@ -24,9 +24,9 @@
     "last_sent": "2026-11-28"
   },
   "https://github.com/anthropics/skills": {
-    "score": 187186,
+    "score": 204050,
     "fingerprint": "a314cbfb2e30e756de68623f0c29e97af5001d3bad01f181c09954fe0c1f5e90",
-    "last_sent": "2026-11-04"
+    "last_sent": "2026-12-04"
   },
   "https://github.com/langflow-ai/langflow": {
     "score": 156926,
@@ -2336,5 +2336,20 @@
     "score": 0,
     "fingerprint": "e35f5dc39911e8c6f65b5822ec5862e05864d9ef8672f525807f173fd9d841d0",
     "last_sent": "2026-12-02"
+  },
+  "https://mixpanel.com/blog/agent-vs-human-queries": {
+    "score": 0,
+    "fingerprint": "09ebcb754ee16b645cf08f355b6df7b1a86e840cdf55d7ada3b9395df2b41215",
+    "last_sent": "2026-12-04"
+  },
+  "https://www.pedbench.com": {
+    "score": 0,
+    "fingerprint": "c9b4c2722958249b26c923f1bc98b241f9831908401e37869aad6b70af8ca465",
+    "last_sent": "2026-12-04"
+  },
+  "https://ulvium.com": {
+    "score": 0,
+    "fingerprint": "9c4a2981c26b75402014c2d89cd77fa9bf90b0d6f4c1a82028e3d05158cc0114",
+    "last_sent": "2026-12-04"
   }
 }
