@@ -2351,5 +2351,25 @@
     "score": 0,
     "fingerprint": "9c4a2981c26b75402014c2d89cd77fa9bf90b0d6f4c1a82028e3d05158cc0114",
     "last_sent": "2026-12-04"
+  },
+  "https://github.com/zzy35150310/agent-hub": {
+    "score": 0,
+    "fingerprint": "336d2cdae761244a5ee7ae3b8d70c7bbb3a9321233d27207a0ba833ddf06dff2",
+    "last_sent": "2026-12-05"
+  },
+  "https://twitter.com/addyosmani/status/2128026328871952420": {
+    "score": 0,
+    "fingerprint": "31ea0756ad4abb70cbc36e8f3ffa21af19f95526eeea233f97fdf59aba02065f",
+    "last_sent": "2026-12-05"
+  },
+  "https://genas.io/": {
+    "score": 0,
+    "fingerprint": "55fc08ebda22da8cad4eb04da27790a282e504c2f072b7aab54f4a2d6d10403e",
+    "last_sent": "2026-12-05"
+  },
+  "https://github.com/asakin/pi-tva-toolbox": {
+    "score": 0,
+    "fingerprint": "d897dc343c0456821f8cc408b2456f0f58469dc7b0f01b951ba7afd66ae34aa9",
+    "last_sent": "2026-12-05"
   }
 }
