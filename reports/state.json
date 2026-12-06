@@ -48,9 +48,9 @@
     "last_sent": "2026-09-20"
   },
   "https://github.com/anthropics/claude-code": {
-    "score": 153195,
+    "score": 158267,
     "fingerprint": "49065a8d6b6ab94bb289c9c4d62d7898c81c5ba1390302ef4a4347b85914988b",
-    "last_sent": "2026-10-24"
+    "last_sent": "2026-12-06"
   },
   "https://github.com/msitarzewski/agency-agents": {
     "score": 169585,
@@ -2371,5 +2371,20 @@
     "score": 0,
     "fingerprint": "d897dc343c0456821f8cc408b2456f0f58469dc7b0f01b951ba7afd66ae34aa9",
     "last_sent": "2026-12-05"
+  },
+  "https://github.com/brinker-ai/agent-barter": {
+    "score": 0,
+    "fingerprint": "e7783214469de96c551ca0276b1dcca5f31e5c7e327a1c9eba6370601e1b6db1",
+    "last_sent": "2026-12-06"
+  },
+  "https://github.com/mkagenius/terminal-skinner": {
+    "score": 0,
+    "fingerprint": "aec663683842b574428da27735657272bdf223a08682641ebe991bb3c4b6715c",
+    "last_sent": "2026-12-06"
+  },
+  "https://github.com/fxsjy/AirMind": {
+    "score": 0,
+    "fingerprint": "e288bdb6ed0878d60f203bb88409c4b8169d4335808ef20232db8b51cb1ac94f",
+    "last_sent": "2026-12-06"
   }
 }
