@@ -2401,5 +2401,25 @@
     "score": 0,
     "fingerprint": "9dcd676d11027bed1400d5982afc6ae93820a532847e2e2a3ab7bf580fdc4c6d",
     "last_sent": "2026-12-07"
+  },
+  "https://justin.poehnelt.com/posts/ai-engineer-talk-ast-grep-agent-migrations": {
+    "score": 0,
+    "fingerprint": "b5be894c8de9871a7458c21aad844ec9c626225f20a3ec704aa39cd6a4fe15e1",
+    "last_sent": "2026-12-08"
+  },
+  "https://turso.tech/blog/what-we-learned-running-cognees-agent-memory-on-turso": {
+    "score": 0,
+    "fingerprint": "40e92e424431bf6908fac02c21433fcf5f62844e5a52acfb0e8d3e78cc23f30b",
+    "last_sent": "2026-12-08"
+  },
+  "https://www.reco.ai/blog/what-an-agent-can-reach-through-the-headless-360-mcp-server": {
+    "score": 0,
+    "fingerprint": "ba9f09c1c321300c43484cd14c65c7747617f4b237246be158520eb3ca4936c0",
+    "last_sent": "2026-12-08"
+  },
+  "https://bump.sh/blog/what-makes-api-documentation-agent-ready": {
+    "score": 0,
+    "fingerprint": "4f2ae5184df326da078a710b2bf6045fcb3cfa005f4f4aa013f9fa6334ef9799",
+    "last_sent": "2026-12-08"
   }
 }
