@@ -2421,5 +2421,25 @@
     "score": 0,
     "fingerprint": "4f2ae5184df326da078a710b2bf6045fcb3cfa005f4f4aa013f9fa6334ef9799",
     "last_sent": "2026-12-08"
+  },
+  "https://news.ycombinator.com/item?id=50821254": {
+    "score": 0,
+    "fingerprint": "6c82e1e6fa9e8757358105c817822253296c578c27f512ec51a7e83c12293aba",
+    "last_sent": "2026-12-09"
+  },
+  "https://blog.apify.com/build-vs-buy-web-scraping": {
+    "score": 0,
+    "fingerprint": "2d2fe809a240722954ca1506c5b0779c57401ccb3c02d51e124f53c25b2d464e",
+    "last_sent": "2026-12-09"
+  },
+  "https://rex.mindmeld360.com/blog/ai-coding-terminals-vs-agent-workspaces": {
+    "score": 0,
+    "fingerprint": "ddfd78b82e48cd0828709a9d9d8e05744a78595a95e893be3c7a20243130765b",
+    "last_sent": "2026-12-09"
+  },
+  "https://arxiv.org/abs/2612.09954": {
+    "score": 0,
+    "fingerprint": "90e561ea7d05f4c7f96c9918fe46edcdeedef4306eab8d83f05bd6cc28bdd442",
+    "last_sent": "2026-12-09"
   }
 }
