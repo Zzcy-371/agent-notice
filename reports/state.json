@@ -2481,5 +2481,25 @@
     "score": 0,
     "fingerprint": "8112012973301da53bfe055f4e884dba8e890c25ccba4aa17f00a04acf54bcde",
     "last_sent": "2026-12-11"
+  },
+  "https://arxiv.org/abs/2612.15908": {
+    "score": 0,
+    "fingerprint": "064a76dc036ef067e05598b45331db4e1dc98923d39c46dc54a16c6fcb753b73",
+    "last_sent": "2026-12-12"
+  },
+  "https://arxiv.org/abs/2612.16090": {
+    "score": 0,
+    "fingerprint": "93edcd46f2fa7c4ff9b14c15637d2bec30ad65717436f7d0b2179e481f54ef6c",
+    "last_sent": "2026-12-12"
+  },
+  "https://arxiv.org/abs/2612.16120": {
+    "score": 0,
+    "fingerprint": "a1bfa7e1a95b4a6fc399cc45176780b2645fdd5c517c0d64a5fcf1eb401f2f98",
+    "last_sent": "2026-12-12"
+  },
+  "https://arxiv.org/abs/2612.16233": {
+    "score": 0,
+    "fingerprint": "8d6acb0d25996c520e3a8d15a6dcde3bf4191f272f18cc6186e6791d756f74f9",
+    "last_sent": "2026-12-12"
   }
 }
