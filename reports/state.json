@@ -78,9 +78,9 @@
     "last_sent": "2026-11-30"
   },
   "https://github.com/DietrichGebert/ponytail": {
-    "score": 190476,
+    "score": 212920,
     "fingerprint": "7d079e3e15e1672385ae4cbadc5e7de19821e3037216533c19198f7aa31cbe70",
-    "last_sent": "2026-11-14"
+    "last_sent": "2026-12-14"
   },
   "https://github.com/nexu-io/open-design": {
     "score": 109054,
@@ -1093,9 +1093,9 @@
     "last_sent": "2026-09-14"
   },
   "https://github.com/JuliusBrussee/caveman": {
-    "score": 119736,
-    "fingerprint": "32481fa7e3452ca978d9f940d591bb3ba2159b2598a28be029bafbdc0b3030b2",
-    "last_sent": "2026-11-14"
+    "score": 126689,
+    "fingerprint": "83576580bc6189bec334f03c061ebcbfa43ae566b2c6d80bc5a3bdd37a3f3509",
+    "last_sent": "2026-12-14"
   },
   "https://arxiv.org/abs/2609.17632": {
     "score": 0,
@@ -2501,5 +2501,15 @@
     "score": 0,
     "fingerprint": "8d6acb0d25996c520e3a8d15a6dcde3bf4191f272f18cc6186e6791d756f74f9",
     "last_sent": "2026-12-12"
+  },
+  "https://uvp.diaporia.com/": {
+    "score": 0,
+    "fingerprint": "d4a7e62fd3fa72c8f84eea1c77d7078703d564b5a504c4ddcce984171ca40fe9",
+    "last_sent": "2026-12-14"
+  },
+  "https://github.com/shifatmasud/winpod": {
+    "score": 0,
+    "fingerprint": "a23a80dd8dd1f073b0e2912c495c267d8e3b0f9bab04b89ff8ef1da9f9578374",
+    "last_sent": "2026-12-14"
   }
 }
