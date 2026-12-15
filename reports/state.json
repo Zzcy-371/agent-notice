@@ -88,14 +88,14 @@
     "last_sent": "2026-11-23"
   },
   "https://github.com/mattpocock/skills": {
-    "score": 324618,
+    "score": 348085,
     "fingerprint": "292a013ebbf9decdaee1516b30e2ba1c4c748cdb56c5910247e292299fed2afa",
-    "last_sent": "2026-11-15"
+    "last_sent": "2026-12-15"
   },
   "https://github.com/VoltAgent/awesome-design-md": {
-    "score": 127578,
+    "score": 140882,
     "fingerprint": "59f3ef81e49a6694e1f621a360acfeaec9078f649528046cf9b771bc7873ddae",
-    "last_sent": "2026-11-15"
+    "last_sent": "2026-12-15"
   },
   "https://github.com/openai/codex": {
     "score": 135451,
@@ -2511,5 +2511,15 @@
     "score": 0,
     "fingerprint": "a23a80dd8dd1f073b0e2912c495c267d8e3b0f9bab04b89ff8ef1da9f9578374",
     "last_sent": "2026-12-14"
+  },
+  "https://axm.sh/blog/introducing-axm": {
+    "score": 0,
+    "fingerprint": "9719fc3056289865c9d7f61585ac7628b4990fe4e9ed6e00bb6b4821db1f6db6",
+    "last_sent": "2026-12-15"
+  },
+  "https://github.com/ndom91/AgentPot": {
+    "score": 0,
+    "fingerprint": "7db953012185ca1beb0b6e6063e7a6acefd65fea413e9fe925aba47badb38f1f",
+    "last_sent": "2026-12-15"
   }
 }
