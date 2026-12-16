@@ -98,9 +98,9 @@
     "last_sent": "2026-12-15"
   },
   "https://github.com/openai/codex": {
-    "score": 135451,
-    "fingerprint": "d353608afc4576c7e24680f41285cb9eaa769895c019bef5c4fd5ec24a5bd7f9",
-    "last_sent": "2026-11-16"
+    "score": 138757,
+    "fingerprint": "53fb006bd148cf3d39ffefff4a794dcd0f2682176b5fa49624b1d8cca12d79a9",
+    "last_sent": "2026-12-16"
   },
   "https://github.com/TauricResearch/TradingAgents": {
     "score": 123014,
@@ -1068,9 +1068,9 @@
     "last_sent": "2026-09-12"
   },
   "https://github.com/Panniantong/Agent-Reach": {
-    "score": 112138,
+    "score": 121121,
     "fingerprint": "1267a4da72669e2a0861aab5dc0c53ee818b09aba4743b6b56e15e47a63ec3af",
-    "last_sent": "2026-11-16"
+    "last_sent": "2026-12-16"
   },
   "https://arxiv.org/abs/2609.11977": {
     "score": 0,
@@ -2521,5 +2521,15 @@
     "score": 0,
     "fingerprint": "7db953012185ca1beb0b6e6063e7a6acefd65fea413e9fe925aba47badb38f1f",
     "last_sent": "2026-12-15"
+  },
+  "https://hypersetai.com": {
+    "score": 0,
+    "fingerprint": "26b13bdd26f79a36e4b582caa5dc7bde5a269fc8a99e288a7abbe6d5215dd51a",
+    "last_sent": "2026-12-16"
+  },
+  "https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder": {
+    "score": 0,
+    "fingerprint": "742b2c6503597a5431e972d7a24c9ace88e38777521db6386ce93b3eede29dc5",
+    "last_sent": "2026-12-16"
   }
 }
