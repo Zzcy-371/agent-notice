@@ -58,9 +58,9 @@
     "last_sent": "2026-11-21"
   },
   "https://github.com/Shubhamsaboo/awesome-llm-apps": {
-    "score": 143265,
+    "score": 148296,
     "fingerprint": "d65aaf7354f913df0b2fc03f2bdb57270f1fff908558efae93f101acc95a14ba",
-    "last_sent": "2026-10-28"
+    "last_sent": "2026-12-17"
   },
   "https://github.com/farion1231/cc-switch": {
     "score": 144413,
@@ -128,9 +128,9 @@
     "last_sent": "2026-07-19"
   },
   "https://github.com/addyosmani/agent-skills": {
-    "score": 118444,
+    "score": 125348,
     "fingerprint": "4affa527cf478fd954bc9135ad972b89c3b334e60b40edabfdfef6538833df3a",
-    "last_sent": "2026-11-17"
+    "last_sent": "2026-12-17"
   },
   "https://github.com/dair-ai/Prompt-Engineering-Guide": {
     "score": 76752,
@@ -2531,5 +2531,15 @@
     "score": 0,
     "fingerprint": "742b2c6503597a5431e972d7a24c9ace88e38777521db6386ce93b3eede29dc5",
     "last_sent": "2026-12-16"
+  },
+  "https://github.com/BlackBadHope/agentops-10d": {
+    "score": 0,
+    "fingerprint": "060eb96e998e7f159f5c92469f7f56621133340a583ae95409e785be5e42168b",
+    "last_sent": "2026-12-17"
+  },
+  "https://huggingface.co/spaces/sriharsha-cr/execution-confidence-gate": {
+    "score": 0,
+    "fingerprint": "4e3290c2ca25a47ea53aa906d34267f3050da430e6548fa543eda2d89dc2f07e",
+    "last_sent": "2026-12-17"
   }
 }
