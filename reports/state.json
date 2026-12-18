@@ -103,9 +103,9 @@
     "last_sent": "2026-12-16"
   },
   "https://github.com/TauricResearch/TradingAgents": {
-    "score": 123014,
-    "fingerprint": "e57b95470e420d84ce99cc370741809e4f9d6110b47eac620fe6f97cc2447637",
-    "last_sent": "2026-11-18"
+    "score": 126615,
+    "fingerprint": "ac6f9f2b447d532a02be0c0f1f6839bc0d174a039de7d2479130afd6689a7a49",
+    "last_sent": "2026-12-18"
   },
   "https://github.com/karpathy/autoresearch": {
     "score": 96506,
@@ -2541,5 +2541,20 @@
     "score": 0,
     "fingerprint": "4e3290c2ca25a47ea53aa906d34267f3050da430e6548fa543eda2d89dc2f07e",
     "last_sent": "2026-12-17"
+  },
+  "https://www.nature.com/articles/s41586-026-11422-6": {
+    "score": 0,
+    "fingerprint": "a4a0c0f293443fd1efeb03e295d8467b666e225dabbb5cfc4ac25e8ae7521385",
+    "last_sent": "2026-12-18"
+  },
+  "https://github.com/workingBen/host-headroom": {
+    "score": 0,
+    "fingerprint": "1d3e2d0cc9922282eb708879dc541399b1837aa74a6bcae578400251134e1ec3",
+    "last_sent": "2026-12-18"
+  },
+  "https://free-tier-control-plane-production.up.railway.app/": {
+    "score": 0,
+    "fingerprint": "9e29d62df876e300d90e3733fc4db1a714d3c3b4ba880868845883629cafe7f2",
+    "last_sent": "2026-12-18"
   }
 }
