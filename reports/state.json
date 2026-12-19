@@ -2556,5 +2556,25 @@
     "score": 0,
     "fingerprint": "9e29d62df876e300d90e3733fc4db1a714d3c3b4ba880868845883629cafe7f2",
     "last_sent": "2026-12-18"
+  },
+  "https://hackwing.domij.info": {
+    "score": 0,
+    "fingerprint": "e9dcfb404e473da1af8843111020f2e2f2b8a85ff7eb2c184f516c1c18bbabd5",
+    "last_sent": "2026-12-19"
+  },
+  "https://twitter.com/Altimor/status/2133986817586438280": {
+    "score": 0,
+    "fingerprint": "dc016f7d6b54b4a54f3285962c2fa776ddeb6530e25f0146cde5e27f6168bdce",
+    "last_sent": "2026-12-19"
+  },
+  "https://agentsplit.net": {
+    "score": 0,
+    "fingerprint": "076597a9d370bbf3b054c741b7829472b504d5080e2d6f486304602726d18b13",
+    "last_sent": "2026-12-19"
+  },
+  "https://github.com/tirai-ai/ronce": {
+    "score": 0,
+    "fingerprint": "c043367240c7c3d03e5b1275556d6c43c5b2a63f901b1bf3a22426cc78ff1eff",
+    "last_sent": "2026-12-19"
   }
 }
