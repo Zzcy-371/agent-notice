@@ -2576,5 +2576,25 @@
     "score": 0,
     "fingerprint": "c043367240c7c3d03e5b1275556d6c43c5b2a63f901b1bf3a22426cc78ff1eff",
     "last_sent": "2026-12-19"
+  },
+  "https://github.com/ringlochid/polyact-cli": {
+    "score": 0,
+    "fingerprint": "77dd2b9db1428e99693aa992e0d9896f7bda18d275a3a119d79820f39c9e39eb",
+    "last_sent": "2026-12-20"
+  },
+  "https://github.com/ravegoth/agentic-par": {
+    "score": 0,
+    "fingerprint": "91ad4f0415623ecffa979a97e4480aa660cef6b235e9d6c3e762a6e013bb89a1",
+    "last_sent": "2026-12-20"
+  },
+  "https://github.com/odtboun/app-harness": {
+    "score": 0,
+    "fingerprint": "462c8b37f6f83e1b354b4456c3b3f7a5a61060f9982dbdabf40d6eabd7beabcf",
+    "last_sent": "2026-12-20"
+  },
+  "https://yeartree.app/agentgarden": {
+    "score": 0,
+    "fingerprint": "239517a65a9aabadebd6e1afc73f2d6ac6757a2dac31213598fd389bcd97e813",
+    "last_sent": "2026-12-20"
   }
 }
