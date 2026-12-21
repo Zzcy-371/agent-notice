@@ -53,9 +53,9 @@
     "last_sent": "2026-12-06"
   },
   "https://github.com/msitarzewski/agency-agents": {
-    "score": 169585,
+    "score": 177099,
     "fingerprint": "4e296fa7a5decd79dd694e9694bf95ec5b578785ac8e7e975bf535abc8df1ebd",
-    "last_sent": "2026-11-21"
+    "last_sent": "2026-12-21"
   },
   "https://github.com/Shubhamsaboo/awesome-llm-apps": {
     "score": 148296,
@@ -163,9 +163,9 @@
     "last_sent": "2026-07-21"
   },
   "https://github.com/earendil-works/pi": {
-    "score": 122819,
+    "score": 127921,
     "fingerprint": "8d197026c00a565ab7cc03d9494597b3e6014ed96e28e7de69a83b14c0533406",
-    "last_sent": "2026-11-19"
+    "last_sent": "2026-12-21"
   },
   "https://smoke-break.pineapplefreefall.com": {
     "score": 0,
@@ -2596,5 +2596,15 @@
     "score": 0,
     "fingerprint": "239517a65a9aabadebd6e1afc73f2d6ac6757a2dac31213598fd389bcd97e813",
     "last_sent": "2026-12-20"
+  },
+  "https://github.com/NVIDIA/NOCA": {
+    "score": 0,
+    "fingerprint": "16ab4395d648ca8be1c96b116a089b7abe06580888e2cf081734445454c7d492",
+    "last_sent": "2026-12-21"
+  },
+  "https://arxiv.org/abs/2612.29645": {
+    "score": 0,
+    "fingerprint": "84da518f6b9e77d499254f020c8c26f7431eb911a82a2191a56b091f51b13977",
+    "last_sent": "2026-12-21"
   }
 }
