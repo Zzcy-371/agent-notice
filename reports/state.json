@@ -1,8 +1,8 @@
 {
   "https://github.com/obra/superpowers": {
-    "score": 323880,
+    "score": 341979,
     "fingerprint": "0ac69362f2d6027e91827ff65a0c0317d0345d85c559aa2721412e0d62e992b3",
-    "last_sent": "2026-11-22"
+    "last_sent": "2026-12-22"
   },
   "https://github.com/affaan-m/ECC": {
     "score": 311464,
@@ -2606,5 +2606,20 @@
     "score": 0,
     "fingerprint": "84da518f6b9e77d499254f020c8c26f7431eb911a82a2191a56b091f51b13977",
     "last_sent": "2026-12-21"
+  },
+  "https://github.com/tt-a1i/archify": {
+    "score": 113103,
+    "fingerprint": "d8b32b0eda301e55d5d52caa1c0fcb547feb9ee30abe99c41b3e4ba5c90fe46b",
+    "last_sent": "2026-12-22"
+  },
+  "https://muse.ai/blog/how-we-built-muse-network": {
+    "score": 0,
+    "fingerprint": "bcc9e242550425e77f42ea286bfae671ff3efaf7871286f94b24c06ff419af47",
+    "last_sent": "2026-12-22"
+  },
+  "https://github.com/th00masml/agent-reliability-guards": {
+    "score": 0,
+    "fingerprint": "ae476feec8c97b65b0fcbb32ccd35057da78d74ee124d614ab753060f994a187",
+    "last_sent": "2026-12-22"
   }
 }
