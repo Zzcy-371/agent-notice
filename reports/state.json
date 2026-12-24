@@ -10,9 +10,9 @@
     "last_sent": "2026-11-27"
   },
   "https://github.com/NousResearch/hermes-agent": {
-    "score": 265758,
+    "score": 275816,
     "fingerprint": "67c528cf73c310a2be5ba4a2429a6e470cc0425e46b4fe0ce31515ddd259f4e8",
-    "last_sent": "2026-11-24"
+    "last_sent": "2026-12-24"
   },
   "https://github.com/ultraworkers/claw-code": {
     "score": 194752,
@@ -2641,5 +2641,20 @@
     "score": 0,
     "fingerprint": "1a27b7a0f3ba086b8d60e94e3d342d94e3071843b7488878ff7c45c0dfc5daa1",
     "last_sent": "2026-12-23"
+  },
+  "https://arxiv.org/abs/2612.37838": {
+    "score": 0,
+    "fingerprint": "a91acd305b3eaaabc5776c15aeef2e3efce4f219779ff6418b820c6281bfe1ea",
+    "last_sent": "2026-12-24"
+  },
+  "https://arxiv.org/abs/2612.37879": {
+    "score": 0,
+    "fingerprint": "b4a63ef4ea8e81b011d2b72d7eb174a4ab4c7e497b277abf11772b6367deb037",
+    "last_sent": "2026-12-24"
+  },
+  "https://arxiv.org/abs/2612.37911": {
+    "score": 0,
+    "fingerprint": "343696a6ebad008a0bed60111291350824c3714ea69da0f386a20f13ec21367b",
+    "last_sent": "2026-12-24"
   }
 }
