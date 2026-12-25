@@ -143,9 +143,9 @@
     "last_sent": "2026-07-20"
   },
   "https://github.com/paperclipai/paperclip": {
-    "score": 116862,
+    "score": 124222,
     "fingerprint": "d44e71edb47d4cbde83923a19ed93dfe6d9f641a9d2b5ac8c1d042733187bcea",
-    "last_sent": "2026-11-25"
+    "last_sent": "2026-12-25"
   },
   "https://www.bleepingcomputer.com/news/security/hugging-face-breach-autonomous-ai-agent-system-internal-datasets-credentials": {
     "score": 0,
@@ -2656,5 +2656,20 @@
     "score": 0,
     "fingerprint": "343696a6ebad008a0bed60111291350824c3714ea69da0f386a20f13ec21367b",
     "last_sent": "2026-12-24"
+  },
+  "https://arxiv.org/abs/2612.39780": {
+    "score": 0,
+    "fingerprint": "0f64983bc06cdd3bb7acfbfee679fd47f44e5489b4cd2fc961200217afead92b",
+    "last_sent": "2026-12-25"
+  },
+  "https://arxiv.org/abs/2612.39815": {
+    "score": 0,
+    "fingerprint": "98cf596d14ea623ada78659fa136e1804ecbdcc1443b2fb96bbb69bb9aac3a10",
+    "last_sent": "2026-12-25"
+  },
+  "https://arxiv.org/abs/2612.39837": {
+    "score": 0,
+    "fingerprint": "e8337243bf02571dbe01ccce525d528ea7027e58c5b1f79224f4554ecc9928ec",
+    "last_sent": "2026-12-25"
   }
 }
