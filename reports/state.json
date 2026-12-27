@@ -5,9 +5,9 @@
     "last_sent": "2026-12-22"
   },
   "https://github.com/affaan-m/ECC": {
-    "score": 311464,
+    "score": 329877,
     "fingerprint": "c99d4b8fb94066db76224fc1bc8dfb91c2be0930dd828f63cd147e90a7e36bf7",
-    "last_sent": "2026-11-27"
+    "last_sent": "2026-12-27"
   },
   "https://github.com/NousResearch/hermes-agent": {
     "score": 275816,
@@ -2691,5 +2691,20 @@
     "score": 0,
     "fingerprint": "374831e23907db9bc6812ed29ff0506dbd4e070765cc237df0d40eea5cf95619",
     "last_sent": "2026-12-26"
+  },
+  "https://reverhost.com/": {
+    "score": 0,
+    "fingerprint": "94d5d924377f6b183d44df94958c6e45e504a2e51137bee4b2c2d3caa6821bf5",
+    "last_sent": "2026-12-27"
+  },
+  "https://github.com/nichochar/koma": {
+    "score": 0,
+    "fingerprint": "16c49eba23426305ca4af55d7d231701bb2b008c61881280a3e6a15cd2f09d48",
+    "last_sent": "2026-12-27"
+  },
+  "https://github.com/RangerWolf/loris-tunnel-app": {
+    "score": 0,
+    "fingerprint": "ef1cdfb41f06ed89df9758aa25c078497ac39935ab35967c13543bbb3c3abe43",
+    "last_sent": "2026-12-27"
   }
 }
