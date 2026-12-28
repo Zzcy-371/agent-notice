@@ -19,9 +19,9 @@
     "fingerprint": "d798dfa02ac9a672e1f160938158b1bf677c96f5a1476f27efcfe40eb753eae2"
   },
   "https://github.com/anomalyco/opencode": {
-    "score": 229673,
+    "score": 237001,
     "fingerprint": "e022a953fa38f1ea4d78f31e67ca1b559f05ca52f46d03f89e55419c8b0f95d7",
-    "last_sent": "2026-11-28"
+    "last_sent": "2026-12-28"
   },
   "https://github.com/anthropics/skills": {
     "score": 204050,
@@ -1763,9 +1763,9 @@
     "last_sent": "2026-10-28"
   },
   "https://github.com/Leonxlnx/taste-skill": {
-    "score": 122430,
+    "score": 134336,
     "fingerprint": "a5af59560432658cd482d96c54b637b54118e36ab79110047635375ee422150c",
-    "last_sent": "2026-11-28"
+    "last_sent": "2026-12-28"
   },
   "https://arxiv.org/abs/2610.36188": {
     "score": 0,
@@ -2706,5 +2706,15 @@
     "score": 0,
     "fingerprint": "ef1cdfb41f06ed89df9758aa25c078497ac39935ab35967c13543bbb3c3abe43",
     "last_sent": "2026-12-27"
+  },
+  "https://softwarebazar.online/blog/run-muse-glimmer-locally": {
+    "score": 0,
+    "fingerprint": "b0d87374cfda60db33026f680e65d300940b6499d7c48d3f14094448d3285ccf",
+    "last_sent": "2026-12-28"
+  },
+  "https://ankacloud.moelove.info/": {
+    "score": 0,
+    "fingerprint": "6d420c7bc8e86541e45ebfaf60f35d53db07412d5c05755454916c771f5f16e8",
+    "last_sent": "2026-12-28"
   }
 }
