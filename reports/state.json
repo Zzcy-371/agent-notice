@@ -73,9 +73,9 @@
     "last_sent": "2026-07-17"
   },
   "https://github.com/browser-use/browser-use": {
-    "score": 122379,
-    "fingerprint": "1887dd858a87296c12c823e1d4826feaed86f56ca6608e0f4aa17ceadceeea33",
-    "last_sent": "2026-11-30"
+    "score": 124668,
+    "fingerprint": "c9d2a882156224584d9a65f59caec28fc0a5c8888d0a6e4036185843bab20c6d",
+    "last_sent": "2026-12-30"
   },
   "https://github.com/DietrichGebert/ponytail": {
     "score": 212920,
@@ -2716,5 +2716,20 @@
     "score": 0,
     "fingerprint": "6d420c7bc8e86541e45ebfaf60f35d53db07412d5c05755454916c771f5f16e8",
     "last_sent": "2026-12-28"
+  },
+  "https://github.com/Snailclimb/JavaGuide": {
+    "score": 160049,
+    "fingerprint": "5620892dc15e7afb4756ef578fdd55a96e072e97c8ad2a3a7172275281fd3664",
+    "last_sent": "2026-12-30"
+  },
+  "https://arxiv.org/abs/2612.45484": {
+    "score": 0,
+    "fingerprint": "5ff2492fdf1c2b2ae77f5ef878704e885ca5bf49e5a5719cad24758324c7c3af",
+    "last_sent": "2026-12-30"
+  },
+  "https://arxiv.org/abs/2612.45506": {
+    "score": 0,
+    "fingerprint": "3888d759040cc79ee6cdce00b588aadd674db94c049414d614be3d85f39ee7fc",
+    "last_sent": "2026-12-30"
   }
 }
