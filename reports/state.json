@@ -2731,5 +2731,25 @@
     "score": 0,
     "fingerprint": "3888d759040cc79ee6cdce00b588aadd674db94c049414d614be3d85f39ee7fc",
     "last_sent": "2026-12-30"
+  },
+  "https://github.com/Parad0x-Labs/vool": {
+    "score": 0,
+    "fingerprint": "d2c2ca5c182afe732cd765014a637f7000efd36c2e5cdb510b690fb2cd5de47a",
+    "last_sent": "2026-12-31"
+  },
+  "https://twitter.com/atxdatadigger/status/2131392602280694217": {
+    "score": 0,
+    "fingerprint": "ae9f7c7ce54ef781749ab4c67055f55982a4cd7eb28d2851e53274f39a87a8ca",
+    "last_sent": "2026-12-31"
+  },
+  "https://arxiv.org/abs/2612.47202": {
+    "score": 0,
+    "fingerprint": "cfaa0624fdaec005372783fbc6cd928e6fffdf0232f77e282481dab4ebc28618",
+    "last_sent": "2026-12-31"
+  },
+  "https://arxiv.org/abs/2612.47254": {
+    "score": 0,
+    "fingerprint": "1925833137cecaaa9eef5405ddf50ac5f734fafb896f8a2775b16c2936aed217",
+    "last_sent": "2026-12-31"
   }
 }
