@@ -2771,5 +2771,25 @@
     "score": 0,
     "fingerprint": "36670e57e70f55ccf240608b7d49cb42d47bee613fc2ce461d785a52f96d716e",
     "last_sent": "2027-01-01"
+  },
+  "https://github.com/microsoft/FreeHand": {
+    "score": 0,
+    "fingerprint": "c31741631d3d388e48156e7277875ca42673f8854da5ca8ae76513f353f886b1",
+    "last_sent": "2027-01-02"
+  },
+  "https://arxiv.org/abs/2612.31265": {
+    "score": 0,
+    "fingerprint": "7ee294a8c31e0872fb8216044384673e607b939c999c0096d48b576ef12cc528",
+    "last_sent": "2027-01-02"
+  },
+  "https://arxiv.org/abs/2612.49247": {
+    "score": 0,
+    "fingerprint": "2c555791652be32cea6185f00a494bb7bc5da9488c0154b3eb5494fc916487c2",
+    "last_sent": "2027-01-02"
+  },
+  "https://arxiv.org/abs/2612.49295": {
+    "score": 0,
+    "fingerprint": "c967ce3e668299afd6f1e6ab0d2aad22953a2497a7dca5b61e3493b64ab60b39",
+    "last_sent": "2027-01-02"
   }
 }
